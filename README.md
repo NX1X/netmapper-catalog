@@ -39,4 +39,7 @@ Issues are off in this repository. For questions and ideas, open an issue in
 
 ## License
 
-Not chosen yet. The listing terms come before the catalog opens.
+[Apache-2.0](LICENSE). This covers the files in this repository: the
+catalog data, the scripts and the docs. Each listed extension keeps its own
+license. The listing terms for authors and users come before the catalog
+opens.
