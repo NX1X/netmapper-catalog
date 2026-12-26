@@ -81,7 +81,6 @@ OSI-approved license.
 
 - The listing terms for authors and users. They come before the catalog
   opens.
-- The license for the catalog data.
 - The exact file format of an entry and of the index.
 - How long the cooldown is before NETMapper offers an update. The current
   proposal is 7 days, with an exception for security fixes.
